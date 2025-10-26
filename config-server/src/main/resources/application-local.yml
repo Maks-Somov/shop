@@ -7,7 +7,7 @@ spring:
           uri: https://github.com/Maks-Somov/config-properties
           search-paths:
             - "{application}"
-          clone-on-start: true
+          clone-on-start: trueNrate
           force-pull: true
 
 eureka:
