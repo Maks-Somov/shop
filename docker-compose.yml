@@ -156,7 +156,7 @@ services:
       SPRING_JPA_PROPERTIES_HIBERNATE_JDBC_TIME_ZONE: UTC
 
       SPRING_CONFIG_IMPORT: "optional:configserver:http://config-server:8888"
-      spring.cloud.openfeign.client.config.discount-api.url: 'http://localhost:8080'
+      spring.cloud.openfeign.client.config.discount-api.url: 'http://localhost:8086'
 
       SPRING_CLOUD_CONFIG_FAIL_FAST: "true"
       SPRING_CLOUD_CONFIG_RETRY_MAX_ATTEMPTS: "15"
